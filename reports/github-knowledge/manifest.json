@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-09-29T06:34:56.028Z",
-  "knowledgeVersion": "12811a1e008d2537",
-  "chunkCount": 5040,
+  "generatedAt": "2026-12-26T12:58:46.489Z",
+  "knowledgeVersion": "92ffb3c49dfa5e5d",
+  "chunkCount": 5848,
   "sources": [
+    {
+      "repo": "Graphify-Labs/graphify",
+      "mode": "allow",
+      "license": "Apache-2.0",
+      "commit": "93060102f482ff4c757344187fe51b0192bdc3ad",
+      "files": 120,
+      "chunks": 260,
+      "error": null
+    },
     {
       "repo": "dbreunig/building-with-jev-skill",
       "mode": "reference-only",
@@ -34,9 +43,18 @@
       "repo": "krusemediallc/arcads-claude-code",
       "mode": "allow",
       "license": "MIT",
-      "commit": "126350103e1357ce4a56c298ebf80787e3e23859",
+      "commit": "0fed9ada60af11208ea08ca2afdada28bbdb3042",
       "files": 14,
       "chunks": 223,
+      "error": null
+    },
+    {
+      "repo": "latent-spaces/brag",
+      "mode": "allow",
+      "license": "MIT",
+      "commit": "51a7c5adb8d8dbd766882b12aa35dd167dfa358f",
+      "files": 10,
+      "chunks": 143,
       "error": null
     },
     {
@@ -70,9 +88,9 @@
       "repo": "NousResearch/hermes-agent",
       "mode": "allow",
       "license": "MIT",
-      "commit": "39faafb61688282a372ff2d59191581588e9a003",
+      "commit": "1d72dad181d9413455b90e8fa876a21a63c9d4ae",
       "files": 2,
-      "chunks": 0,
+      "chunks": 38,
       "error": null
     },
     {
@@ -88,18 +106,18 @@
       "repo": "deepseek-ai/deepseek-harness",
       "mode": "allow",
       "license": "MIT",
-      "commit": "4878cdabd87d4041bdaff61d04c966883b9fd07a",
+      "commit": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0",
       "files": 9,
-      "chunks": 110,
+      "chunks": 123,
       "error": null
     },
     {
       "repo": "Alishahryar1/free-claude-code",
       "mode": "allow",
       "license": "MIT",
-      "commit": "0c3a1de257ce9cede7d81ac13a71018531d6d33d",
+      "commit": "af6c37014a7f330319cfb4281b352e55a1ac0bfb",
       "files": 1,
-      "chunks": 34,
+      "chunks": 42,
       "error": null
     },
     {
@@ -124,7 +142,7 @@
       "repo": "mindsdb/mindshub",
       "mode": "allow",
       "license": "MIT",
-      "commit": "780bbcbb8b9367c667e9b6af2aecc8277f24c0ad",
+      "commit": "3f7d3c690295c52b64f512333c59465d20bce0b9",
       "files": 1,
       "chunks": 15,
       "error": null
@@ -133,9 +151,9 @@
       "repo": "rowboatlabs/rowboat",
       "mode": "allow",
       "license": "Apache-2.0",
-      "commit": "c38f69a0268711909ec53987e2d797804ea0dab8",
-      "files": 9,
-      "chunks": 137,
+      "commit": "26b3103997da136486f0ccf9d92923daab350e1f",
+      "files": 12,
+      "chunks": 260,
       "error": null
     },
     {
@@ -160,9 +178,9 @@
       "repo": "EbookFoundation/free-programming-books",
       "mode": "allow",
       "license": "CC-BY-4.0",
-      "commit": "07fdc1d3cbafe8a7ff6e5dedf2aed35778092ac7",
+      "commit": "00cc906a168d17f2de2e3dd2549081d9df1a4351",
       "files": 2,
-      "chunks": 187,
+      "chunks": 191,
       "error": null
     },
     {
@@ -259,18 +277,18 @@
       "repo": "WestFox-AwA/dsh-prompt-optimizer",
       "mode": "allow",
       "license": "BSD-3-Clause",
-      "commit": "e9fd231f65b3ef0f6d04325f581fd62277ac3777",
+      "commit": "3805bdd87bb02f042ba335d8304056a8760877d9",
       "files": 3,
-      "chunks": 49,
+      "chunks": 55,
       "error": null
     },
     {
       "repo": "drona23/claude-token-efficient",
       "mode": "allow",
       "license": "MIT",
-      "commit": "0d30a6db75af983b8ababf585f28faefdfc87895",
+      "commit": "20a86d74418b187c2c76a1f730d63fd02af26986",
       "files": 17,
-      "chunks": 59,
+      "chunks": 60,
       "error": null
     },
     {
@@ -295,16 +313,16 @@
       "repo": "nadimtuhin/claude-token-optimizer",
       "mode": "allow",
       "license": "MIT",
-      "commit": "130f25cf721c0f39a7fb1b6fff912001fba8ca84",
+      "commit": "0c3da592ce7a6a2438ce28ade2a253f52766c5de",
       "files": 1,
-      "chunks": 23,
+      "chunks": 20,
       "error": null
     },
     {
       "repo": "Mintplex-Labs/anything-llm",
       "mode": "allow",
       "license": "MIT",
-      "commit": "a355703427c67c5be17bc57c4c5d5d034e275444",
+      "commit": "14df84ade8d8e830a5f1b15e99245c87d312e586",
       "files": 1,
       "chunks": 32,
       "error": null
@@ -313,9 +331,9 @@
       "repo": "Zackriya-Solutions/meetily",
       "mode": "allow",
       "license": "MIT",
-      "commit": "a2cb62e827da7ef59f65064c97233efb2313878e",
+      "commit": "7591fb68ab4fa7c2092f20525d4df7c7efec2d80",
       "files": 5,
-      "chunks": 80,
+      "chunks": 97,
       "error": null
     },
     {
@@ -394,9 +412,9 @@
       "repo": "HKUDS/DeepTutor",
       "mode": "allow",
       "license": "Apache-2.0",
-      "commit": "ef2d9e5c3c99fd073742c5aadc2bb9584b1e503b",
-      "files": 1,
-      "chunks": 101,
+      "commit": "37d9d984683e014a17c01751baf391dbe2933eec",
+      "files": 120,
+      "chunks": 260,
       "error": null
     },
     {
@@ -439,16 +457,16 @@
       "repo": "AIGeniusInstitute/deepthink",
       "mode": "allow",
       "license": "MIT",
-      "commit": "baaec44627100a5f4e1463c8e72ae3868fc89f7c",
+      "commit": "87a72a19b5137900e030baf1b61cbd68d5944248",
       "files": 1,
-      "chunks": 117,
+      "chunks": 129,
       "error": null
     },
     {
       "repo": "qxresearch/qxresearch-event-1",
       "mode": "allow",
       "license": "MIT",
-      "commit": "5132ade5efc61557fb6a4c9beedc8a13cbb5612d",
+      "commit": "0aed68aed9ea5c7087d5fc7ef4fbfea3eb1edccb",
       "files": 1,
       "chunks": 10,
       "error": null
@@ -457,16 +475,16 @@
       "repo": "microsoft/ML-For-Beginners",
       "mode": "allow",
       "license": "MIT",
-      "commit": "de2d4e12236445198213a0711855e348e7253cd4",
+      "commit": "8bc5d13acf7062099b8fdc9330bbe41253fdf132",
       "files": 1,
-      "chunks": 38,
+      "chunks": 39,
       "error": null
     },
     {
       "repo": "lutzroeder/netron",
       "mode": "allow",
       "license": "MIT",
-      "commit": "cb26882cf1ede8104359e0aaf7c0631b49fa4fb3",
+      "commit": "b2efc4cfe2e6af1e33da39566834f27990ab1b86",
       "files": 1,
       "chunks": 5,
       "error": null
@@ -475,16 +493,16 @@
       "repo": "ludwig-ai/ludwig",
       "mode": "allow",
       "license": "Apache-2.0",
-      "commit": "0e84ffa776d5707c9200fb475611834250343d2e",
+      "commit": "faac6ecba8ad65d93692e6fa69d8046a88a5824a",
       "files": 1,
-      "chunks": 23,
+      "chunks": 27,
       "error": null
     },
     {
       "repo": "clearml/clearml",
       "mode": "allow",
       "license": "Apache-2.0",
-      "commit": "6f546a58469ce829709290f33ffeafdca1771942",
+      "commit": "84504c3463a98aa01220c83ba4d8f1a8406ed73b",
       "files": 1,
       "chunks": 19,
       "error": null
@@ -610,7 +628,7 @@
       "repo": "truongnh1992/gemini-ai-code-reviewer",
       "mode": "allow",
       "license": "MIT",
-      "commit": "7c4b01afa073e48a44c72cdc1d010f9e3b95686f",
+      "commit": "f9ab8e6b6ec8507aff632c159b5b8c0a771be215",
       "files": 1,
       "chunks": 7,
       "error": null
@@ -637,25 +655,25 @@
       "repo": "conorbronsdon/avoid-ai-writing",
       "mode": "allow",
       "license": "MIT",
-      "commit": "e369d149a9cf842bf4594dcccd08ded48a68d994",
+      "commit": "31c6a9aab87c6dcb17a42d1769d351613b4e2751",
       "files": 1,
-      "chunks": 58,
+      "chunks": 57,
       "error": null
     },
     {
       "repo": "every-app/open-seo",
       "mode": "allow",
       "license": "MIT",
-      "commit": "0ffff93101043aad7600a3b6a499a0cd2887ef49",
+      "commit": "326d05619022b6d31d6cf99f086730af4c6767bc",
       "files": 1,
-      "chunks": 8,
+      "chunks": 11,
       "error": null
     },
     {
       "repo": "ComposioHQ/composio",
       "mode": "allow",
       "license": "MIT",
-      "commit": "c7e7da1e0542a1fbe82629bcf96c9da1d3f9da25",
+      "commit": "0d8e73bbcbcf60ffa84a57d1c581d5f45c601c6d",
       "files": 1,
       "chunks": 15,
       "error": null
@@ -664,7 +682,7 @@
       "repo": "higgsfield-ai/cli",
       "mode": "allow",
       "license": "MIT",
-      "commit": "dc7e2d2eac0b1fdad255de24d87552d1ba479037",
+      "commit": "fd21e7cb550b5835cc00c6b4abfea0c02fe77ff2",
       "files": 1,
       "chunks": 37,
       "error": null
@@ -673,7 +691,7 @@
       "repo": "tashfeenahmed/freellmapi",
       "mode": "allow",
       "license": "MIT",
-      "commit": "c47a9e7bf8f28fc960613fc9a982e2d63e44783d",
+      "commit": "cba628f2630a9e99775bc6240f0ef9c7b7cda969",
       "files": 120,
       "chunks": 260,
       "error": null
@@ -682,18 +700,18 @@
       "repo": "msitarzewski/agency-agents",
       "mode": "allow",
       "license": "MIT",
-      "commit": "68f01534ef30805ed3764f2d302ad03fe443707a",
+      "commit": "b8426d6313d39f733f139feae19600b8082eff61",
       "files": 1,
-      "chunks": 103,
+      "chunks": 106,
       "error": null
     },
     {
       "repo": "OpenHands/OpenHands",
       "mode": "allow",
       "license": "MIT",
-      "commit": "94e156a8c7b7a468d7c60bda3a38757bfbfd4a79",
+      "commit": "5d0ac00dcaa5ec45b885cc9bbf63faa7e1ee6673",
       "files": 1,
-      "chunks": 14,
+      "chunks": 19,
       "error": null
     },
     {
@@ -718,18 +736,18 @@
       "repo": "Panniantong/Agent-Reach",
       "mode": "allow",
       "license": "MIT",
-      "commit": "a19a171fa980a0785849596492e0af4db800c82f",
+      "commit": "af15a76c4a1debb6246e5d99cef1af0535bd56e3",
       "files": 2,
-      "chunks": 50,
+      "chunks": 47,
       "error": null
     },
     {
       "repo": "CodebuffAI/freebuff",
       "mode": "allow",
       "license": "Apache-2.0",
-      "commit": "29e831c9e4094e1daeee9fd5ba60d0f00a1ac9c5",
+      "commit": "54e18d48e4ddb5565531af4c611f479258acca55",
       "files": 1,
-      "chunks": 12,
+      "chunks": 11,
       "error": null
     },
     {
@@ -790,9 +808,9 @@
       "repo": "nolly-studio/cult-ui",
       "mode": "allow",
       "license": "MIT",
-      "commit": "ee98a5dd2e319b63cc2e707dd968d6af04209b7e",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
       "files": 1,
-      "chunks": 13,
+      "chunks": 17,
       "error": null
     },
     {
@@ -835,7 +853,7 @@
       "repo": "atharva9167j/dom-to-pptx",
       "mode": "allow",
       "license": "MIT",
-      "commit": "939ef79f00db8f9f5f4f75b590e83e380abce197",
+      "commit": "7ba6a368106a362d182201015d762781caad34e7",
       "files": 0,
       "chunks": 0,
       "error": null
@@ -844,9 +862,9 @@
       "repo": "hugohe3/ppt-master",
       "mode": "allow",
       "license": "MIT",
-      "commit": "680de11f1bef4628b68d5daad9dffec569fbd51f",
+      "commit": "025c3ea605a1ba42431be3eef9210c7e81b797da",
       "files": 1,
-      "chunks": 37,
+      "chunks": 39,
       "error": null
     },
     {
@@ -880,9 +898,9 @@
       "repo": "presenton/presenton",
       "mode": "allow",
       "license": "Apache-2.0",
-      "commit": "0449eaa7c9acf7fc0d4ce68b4787fea484c024af",
+      "commit": "051f4f452cabec653754ab600e9c5994026c4b78",
       "files": 1,
-      "chunks": 61,
+      "chunks": 67,
       "error": null
     },
     {
@@ -898,7 +916,7 @@
       "repo": "ghiscoding/excel-builder-vanilla",
       "mode": "allow",
       "license": "MIT",
-      "commit": "6ce5a7537b6ef2bf17997d36bab2eeeaebbc8f67",
+      "commit": "c7483af5068639b2c7b878085ca51824861801d3",
       "files": 1,
       "chunks": 19,
       "error": null
@@ -934,25 +952,25 @@
       "repo": "wasp-lang/open-saas",
       "mode": "allow",
       "license": "MIT",
-      "commit": "cbd30162b05d798b3a3f955ab5781940b67bec89",
+      "commit": "1d0ecd8bce4ca15b39a5126e19d64ffd806d3291",
       "files": 1,
-      "chunks": 12,
+      "chunks": 13,
       "error": null
     },
     {
       "repo": "Anil-matcha/awesome-generative-ai-apps",
       "mode": "allow",
       "license": "MIT",
-      "commit": "8fcaa253fbb81771412f195b215e5b30ae710ee4",
+      "commit": "8fd6f8d92cf9118b70fd58883e30e44741fc3f85",
       "files": 1,
-      "chunks": 40,
+      "chunks": 39,
       "error": null
     },
     {
       "repo": "jatingargiitk/saas-builder",
       "mode": "allow",
       "license": "MIT",
-      "commit": "a2a0c4ac88daec672a5f6ee50f148488e0fbc9a4",
+      "commit": "9def889b9ce5dc912f3ddade1f3c4ba560ee2e52",
       "files": 1,
       "chunks": 11,
       "error": null
@@ -1042,18 +1060,18 @@
       "repo": "vladandreevg/salesmancrm",
       "mode": "allow",
       "license": "Apache-2.0",
-      "commit": "047cf8106aebdba6bd81a3e80054257d89460de9",
+      "commit": "4362274738c8f790bd8a962014ad1b0240767e3b",
       "files": 1,
-      "chunks": 17,
+      "chunks": 18,
       "error": null
     },
     {
       "repo": "trycompai/crm",
       "mode": "allow",
       "license": "MIT",
-      "commit": "6d4793dd6d7aeea91aa6a034e00b17d7408a2d08",
+      "commit": "c9473b82e3b4bfd5d0598bbdf7c1f36f3d2d68f0",
       "files": 1,
-      "chunks": 24,
+      "chunks": 25,
       "error": null
     },
     {
@@ -1069,7 +1087,7 @@
       "repo": "higgsfield-ai/higgsfield",
       "mode": "allow",
       "license": "Apache-2.0",
-      "commit": "d12a36e66024a93d33ec61826a77d5a346c16869",
+      "commit": "5d133a4ce023d6dd82fdbf9e3b9f6f0b66190fde",
       "files": 1,
       "chunks": 8,
       "error": null
@@ -1231,7 +1249,7 @@
       "repo": "vercel/vercel",
       "mode": "allow",
       "license": "Apache-2.0",
-      "commit": "c628be7835e03a965b93e9cf9e2bd5ac2acbf5eb",
+      "commit": "1171826449869b98c484b5932583f70cace3f924",
       "files": 120,
       "chunks": 260,
       "error": null
@@ -1258,25 +1276,25 @@
       "repo": "FTShare-Lab/FTShare-MCP",
       "mode": "allow",
       "license": "MIT",
-      "commit": "1ab492169881595490165e132a9b9fbdaa38df1c",
+      "commit": "709b16d48557f500f611e2ddd1ecee992bef6717",
       "files": 2,
-      "chunks": 34,
+      "chunks": 38,
       "error": null
     },
     {
       "repo": "edilsonaguiais/sgs-peritos",
       "mode": "allow",
       "license": "MIT",
-      "commit": "205a501959f961d1c2543141ff18cf958e202c82",
-      "files": 1,
-      "chunks": 10,
-      "error": null
+      "commit": null,
+      "files": 0,
+      "chunks": 0,
+      "error": "404 https://api.github.com/repos/edilsonaguiais/sgs-peritos/commits/main"
     },
     {
       "repo": "FTShare-Lab/FTShare-skill",
       "mode": "allow",
       "license": "MIT",
-      "commit": "c8719e20fe872ec38821a58b4d3c26ee6fcc7e97",
+      "commit": "c5dae3b945081a79a42a64182dfe92b87409b505",
       "files": 120,
       "chunks": 260,
       "error": null
@@ -1546,7 +1564,7 @@
       "repo": "YoYoGames/GameMaker-HTML5",
       "mode": "allow",
       "license": "Apache-2.0",
-      "commit": "60e51be51ce7f3d52025ef18106cf172b8e22a00",
+      "commit": "b32e6cd1b71d1f8ce98aae57b52bc1ea2206fc24",
       "files": 1,
       "chunks": 4,
       "error": null
@@ -1645,9 +1663,9 @@
       "repo": "HBAI-Ltd/Toonflow-app",
       "mode": "allow",
       "license": "MIT",
-      "commit": "d86cce6b689916ab73f75bc4c1f42a2a7424516c",
-      "files": 2,
-      "chunks": 57,
+      "commit": "51faf98863adbcdfce8058bd8cf01cc772f4f53f",
+      "files": 1,
+      "chunks": 54,
       "error": null
     },
     {
@@ -1708,9 +1726,9 @@
       "repo": "Donchitos/Claude-Code-Game-Studios",
       "mode": "allow",
       "license": "MIT",
-      "commit": "7ed2c3e9c46c880c9780fbce49266e7edfa15141",
+      "commit": "abc0de79d6ceb0b5d7aa693945849b3937afbe6a",
       "files": 15,
-      "chunks": 245,
+      "chunks": 256,
       "error": null
     },
     {
@@ -1771,7 +1789,7 @@
       "repo": "zardoy/minecraft-web-client",
       "mode": "allow",
       "license": "MIT",
-      "commit": "637b62f9086d8d33844e7562d1e23a4b5ca408bb",
+      "commit": "1fe24167c8067fcb6eb651dc01c6a0d538fcfe85",
       "files": 2,
       "chunks": 30,
       "error": null
@@ -1825,7 +1843,7 @@
       "repo": "GAIR-NLP/ASI-Evolve",
       "mode": "allow",
       "license": "Apache-2.0",
-      "commit": "fb8a67e552e25cf8b7144d4e7f1a17f665055130",
+      "commit": "210707a3d4a3bb1cee458919462c07640d7dfff1",
       "files": 5,
       "chunks": 47,
       "error": null
@@ -1942,7 +1960,7 @@
       "repo": "GPUOpen-LibrariesAndSDKs/FidelityFX-SDK",
       "mode": "allow",
       "license": "MIT",
-      "commit": "60f4ea81909200d8542eca14dccb2628b763a9a3",
+      "commit": "7539ae8b6568ad29ed78a753404351daf3b5cca7",
       "files": 11,
       "chunks": 260,
       "error": null
